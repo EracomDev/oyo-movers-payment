@@ -1,0 +1,205 @@
+/* Payment Page Styles */
+.payment-page {
+  max-width: 720px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.payment-container {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+  margin-bottom: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.payment-header h2 {
+  color: #1a1a1a;
+  margin-bottom: 8px;
+  font-size: 24px;
+  font-weight: 700;
+}
+.payment-header p {
+  color: #666;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.payment-header p {
+  color: #666;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Payment Form Styles */
+.payment-form {
+  margin-top: 20px;
+}
+
+.pay-button {
+  width: 100%;
+  background: #635bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 16px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 16px;
+  cursor: pointer;
+  transition: background-color 0.18s, box-shadow 0.18s;
+}
+
+.pay-button:hover:not(:disabled) {
+  background: #5a54d8;
+}
+
+.pay-button:disabled {
+  background: #aab7c4;
+  cursor: not-allowed;
+}
+
+.payment-message {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 6px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #dc2626;
+  font-size: 14px;
+}
+
+/* Payment Info Styles */
+.payment-info {
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 18px;
+  border: 1px solid #e2e8f0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.payment-info h3 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  color: #1a1a1a;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.payment-info p {
+  margin: 8px 0;
+  color: #4a5568;
+  font-size: 14px;
+}
+
+.payment-info strong {
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+/* Loading States */
+.payment-loading,
+.payment-error,
+.payment-success {
+  text-align: center;
+  padding: 40px 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.payment-loading h2,
+.payment-error h2,
+.payment-success h2 {
+  margin-bottom: 12px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.payment-loading h2 {
+  color: #635bff;
+}
+
+.payment-error h2 {
+  color: #dc2626;
+}
+
+.payment-success h2 {
+  color: #059669;
+}
+
+.payment-loading p,
+.payment-error p,
+.payment-success p {
+  color: #666;
+  margin-bottom: 8px;
+}
+
+/* Retry Button */
+.retry-button {
+  background: #635bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.retry-button:hover {
+  background: #5a54d8;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .payment-page {
+    padding: 14px;
+  }
+  
+  .payment-container {
+    padding: 16px;
+  }
+  
+  .payment-header h2 {
+    font-size: 20px;
+  }
+  
+  .payment-info {
+    padding: 12px;
+  }
+}
+
+/* Extra small screens - improve spacing and typography */
+@media (max-width: 420px) {
+  .payment-header h2 {
+    font-size: 18px;
+  }
+  .payment-header p {
+    font-size: 14px;
+  }
+  .pay-button {
+    padding: 12px 14px;
+    font-size: 15px;
+  }
+  .payment-message {
+    font-size: 13px;
+    padding: 10px;
+  }
+}
+
+/* Utility: full-width cards inside containers */
+.card-body, .card {
+  width: 100%;
+  box-sizing: border-box;
+}
